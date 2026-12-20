@@ -10,6 +10,7 @@ My Data Structures & Algorithms journey in C++ — learning in public, one day a
 | [Day02](Day02) | Control flow: if-else, Ternary, Switch, for / while / do-while loops, Prime check | `01.ConditionalStatements.cpp` ... `07.CheckPrime.cpp` |
 | [Day03](Day03) | Pattern printing: Inverted Star, Character Pyramid, Hollow Rectangle, Inverted Rotated, Floyd's Triangle, Diamond, Butterfly | `01.InvertedStar.cpp` ... `07.Butterfly.cpp` |
 | [Day04](Day04) | Number problems: Factorial, Prime Number, Binomial Coefficient, Primes in Range, Decimal to Binary, Binary to Decimal | `01.Factorial.cpp` ... `06.BinaryToDecimal.cpp` |
+| [Day05](Day05) | Advanced C++: Exception Handling, File Handling, Multithreading | `01.ExceptionHandling.cpp`, `02.FileHandling.cpp`, `03.Multithreading.cpp` |
 
 ## How to run
 
