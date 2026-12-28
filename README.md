@@ -12,6 +12,7 @@ My Data Structures & Algorithms journey in C++ — learning in public, one day a
 | [Day04](Day04) | Number problems: Factorial, Prime Number, Binomial Coefficient, Primes in Range, Decimal to Binary, Binary to Decimal | `01.Factorial.cpp` ... `06.BinaryToDecimal.cpp` |
 | [Day05](Day05) | Advanced C++: Exception Handling, File Handling, Multithreading | `01.ExceptionHandling.cpp`, `02.FileHandling.cpp`, `03.Multithreading.cpp` |
 | [Day06](Day06) | Pointers & references: Address-of, Reference Variables, Dereference Operator, Pointers, Passing Arguments | `01.AddressOf.cpp` ... `05.PassingArguments.cpp` |
+| [Day07](Day07) | Arrays: Introduction, Largest in Array, Reverse Array, Linear Search, Binary Search, Dynamic Array | `01.ArrayIntroduction.cpp` ... `10.DynamicArray.cpp` |
 
 ## How to run
 
