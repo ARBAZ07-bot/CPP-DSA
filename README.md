@@ -15,6 +15,7 @@ My Data Structures & Algorithms journey in C++ — learning in public, one day a
 | [Day07](Day07) | Arrays: Introduction, Largest in Array, Reverse Array, Linear Search, Binary Search, Subarrays, Max Sum Subarray, Buy & Sell Stocks, Trapping Rainwater, Dynamic Array | `01.ArrayIntroduction.cpp` ... `10.DynamicArray.cpp` |
 | [Day08](Day08) | Sorting: Bubble, Selection, Insertion, Counting Sort, Inbuilt Sort | `01.BubbleSort.cpp` ... `05.InbuiltSort.cpp` |
 | [Day09](Day09) | 2D Arrays: Introduction, Dynamic 2D Array, Diagonal Sum, Spiral Matrix, Search in Sorted Matrix | `01.2dArrayIntro.cpp` ... `05.SearchInSortedMatrix.cpp` |
+| [Day10](Day10) | Vectors (STL): Vector Class, Vector Iteration, Pair Sum, 2D Vector | `01.VectorClass.cpp` ... `04.2dVector.cpp` |
 
 ## How to run
 
